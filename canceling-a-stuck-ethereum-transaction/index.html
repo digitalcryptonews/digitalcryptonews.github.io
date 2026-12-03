@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to cancel a stuck Ethereum transaction | Finality</title>
+<meta name="description" content="Cancel a stuck Ethereum transaction by replacing its nonce with a higher-fee transaction, then check which hash confirmed.">
+<link rel="canonical" href="https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#0a0b13">
+<meta name="author" content="The Finality Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Finality">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Canceling a Stuck Ethereum Transaction">
+<meta property="og:description" content="Cancel a stuck Ethereum transaction by replacing its nonce with a higher-fee transaction, then check which hash confirmed.">
+<meta property="og:url" content="https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/">
+<meta property="og:image" content="https://digitalcryptonews.github.io/assets/covers/canceling-a-stuck-ethereum-transaction-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Canceling a Stuck Ethereum Transaction"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Canceling a Stuck Ethereum Transaction">
+<meta name="twitter:description" content="Cancel a stuck Ethereum transaction by replacing its nonce with a higher-fee transaction, then check which hash confirmed.">
+<meta property="article:published_time" content="2026-12-03T13:04:31+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/assets/sf0c4226ca7.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Finality" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://digitalcryptonews.github.io/#website",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Finality reports crypto news: protocol upgrades, network incidents, exchange and stablecoin developments, regulation and the projects shaping blockchain."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/#webpage",
+      "url": "https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/",
+      "name": "How to cancel a stuck Ethereum transaction | Finality",
+      "isPartOf": {
+        "@id": "https://digitalcryptonews.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/#article",
+      "headline": "Canceling a Stuck Ethereum Transaction",
+      "isAccessibleForFree": true,
+      "description": "Cancel a stuck Ethereum transaction by replacing its nonce with a higher-fee transaction, then check which hash confirmed.",
+      "datePublished": "2026-12-03T13:04:31+00:00",
+      "dateModified": "2026-12-03T13:04:31+00:00",
+      "url": "https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/",
+      "mainEntityOfPage": {
+        "@id": "https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "wordCount": 775,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/canceling-a-stuck-ethereum-transaction-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/canceling-a-stuck-ethereum-transaction-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/canceling-a-stuck-ethereum-transaction-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digitalcryptonews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Canceling a Stuck Ethereum Transaction",
+          "item": "https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://digitalcryptonews.github.io/#org",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://digitalcryptonews.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5310415" href="#main">Skip to content</a>
+<header class="s33420e7">
+  <div class="s6a0e32e">
+    <a class="s888ca35" href="/">Finality</a>
+    <p class="s9c11555">Crypto protocol and market news</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s2df380e s80bd518">
+  <header class="s9285f16">
+    <h1 class="s8fadb46">Canceling a Stuck Ethereum Transaction</h1>
+<p class="s8b5835b">Cancel a stuck Ethereum transaction by replacing its nonce with a higher-fee transaction, then check which hash confirmed.</p>    <p class="s20d0529 s6761fa5"><span>The Finality Desk</span><time datetime="2026-12-03T13:04:31+00:00">Dec 3, 2026 · 13:04 UTC</time><span>4 min read</span><span>#58b22a</span></p>
+  </header>
+<figure class="sf48ee97"><img width="1200" height="630" fetchpriority="high" class="se782955" src="/assets/covers/canceling-a-stuck-ethereum-transaction.jpg" alt="Canceling a Stuck Ethereum Transaction"></figure>  <div class="s6dbe647"><p>A pending Ethereum transaction can be canceled by submitting a higher-fee replacement from the same account with the same nonce, usually a zero-ETH transfer to yourself; the first transaction included consumes that nonce.</p>
+<ul>
+<li>If the transaction is confirmed, wallet cancellation is no longer possible; decide what action can address its result.</li>
+<li>If you want the original action to happen sooner, choose Speed up, not Cancel.</li>
+<li>If a later transaction is queued, inspect the earlier pending nonce that may be blocking it.</li>
+</ul>
+<h2>What should you check before canceling?</h2>
+<p>Before canceling, have access to the signing account, enough ETH for replacement gas, and the original nonce. Find the transaction hash and network in MetaMask, then enter the hash on Etherscan to see its status and details. A confirmed transaction has already executed; a pending one may still be replaced.</p>
+<p>Inspect the account’s pending transactions in nonce order before signing. Ethereum processes an account’s transactions in sequence, so an earlier pending nonce can hold later transactions back. Resolving that earliest blocker may let the queued transactions proceed; canceling a later nonce first will not clear the earlier one. For the nonce and fee fields, see <a href="https://ethereum.org/developers/docs/transactions/" rel="nofollow noopener">Ethereum’s transaction documentation</a>.</p>
+<p>Cancel is for stopping the pending action. Speed up resubmits the intended action with the same nonce and higher fees, so it keeps the original recipient and purpose. MetaMask explains the difference in its <a href="https://support.metamask.io/manage-crypto/transactions/how-to-speed-up-or-cancel-a-pending-transaction/" rel="nofollow noopener">pending transaction instructions</a>. When a confirmed Bungee Bridge source transfer means you need to plan a later cross-chain move, you can compare routes at <a href="https://bungee.exchange" rel="nofollow noopener">bungee.exchange</a>.</p>
+<h2>How do you replace the pending transaction?</h2>
+<p>Use MetaMask’s Cancel option first when it is available; otherwise, send a same-nonce replacement yourself. Follow these steps in the account and network that sent the original:</p>
+<ol>
+<li><strong>Verify the hash and queue.</strong> Open the original transaction in MetaMask and check the same hash on Etherscan. Confirm the network, pending status, sender account, and nonce. Inspect earlier pending nonces; the visible result is the precise transaction you need to replace.</li>
+<li><strong>Choose the intended outcome.</strong> Select Cancel to stop the action, or Speed up to preserve it with a higher fee. Do not choose Speed up when the recipient or contract call is what you want to stop; its result is another attempt at that action.</li>
+<li><strong>Submit the cancellation.</strong> In MetaMask, select Cancel and review the replacement details before signing. If that option is unavailable, create a zero-ETH transfer to your own account, set its nonce to the original nonce, and review the destination and value. Raise both the max fee and priority fee above the original enough to satisfy replacement rules and current network conditions. The visible result should be a newly submitted replacement hash. A higher fee cannot guarantee it will be included first.</li>
+<li><strong>Follow both hashes.</strong> Check the original and replacement on Etherscan until one confirms. Review the confirmed transaction’s recipient and details: a self-transfer indicates the cancellation replacement executed, while the original recipient or contract indicates the original action executed. The task is done when the replacement confirms and the account nonce advances; only one transaction with that nonce can be included.</li>
+</ol>
+<h2>What changes when the replacement confirms?</h2>
+<p>Before replacement, the original action is still pending and may execute. After a same-nonce self-transfer confirms first, the account nonce advances and the original can no longer execute with that nonce. The account’s transaction state changed; the replacement does not undo an action that had already confirmed. If the original confirms first, the cancellation arrives too late.</p>
+<p>For example, if the pending transaction is a <a href="https://bungeebridge.co" rel="noopener">Bungee Bridge</a> source transfer, a confirmed source transaction is the cutoff: wallet Cancel cannot reverse it. Check the confirmed hash and recipient to establish what happened. The destination-side outcome is a separate matter from canceling the Ethereum transaction.</p>
+<h2>Does canceling or resetting a transaction change anything else?</h2>
+<h3>Does canceling an Ethereum transaction cost gas?</h3>
+<p>Yes, if the cancellation replacement is included, it uses gas and the account pays the transaction fee. The replacement competes with the original for the same nonce; if it never confirms, the original may still confirm instead.</p>
+<h3>Does resetting MetaMask cancel pending transactions?</h3>
+<p>No. Resetting MetaMask clears local transaction history; it does not replace an on-chain transaction. Check the hash and nonce on the explorer, then use a same-nonce replacement if the original remains pending.</p>
+<h3>Does canceling a transfer revoke token approval?</h3>
+<p>No. Replacing a pending approval transaction can stop that approval from executing, but it does not revoke an allowance that was already confirmed. Revoking an existing approval requires a separate on-chain transaction and gas. After confirming the winning hash, inspect the account’s allowance before deciding whether a revocation is needed.</p></div>
+  <aside class="sf6772fe">
+    <h2 class="s1fbb41f">Related</h2>
+    <ul class="sdb65053">
+<li><a href="/sofi-brings-sofiusd-to-polygon-for-its-17-million-members/">SoFi brings SoFiUSD to Polygon for its 17 million members</a></li><li><a href="/why-does-a-stable-pool-rate-drift-when-its-reserves-are-uneven/">Why does a stable pool rate drift when its reserves are uneven?</a></li><li><a href="/how-to-verify-a-defi-lending-deposit-on-etherscan-check-credit/">How to verify a DeFi lending deposit on Etherscan: check credit</a></li><li><a href="/wlfi-loses-half-its-value-as-binance-reviews-futures-closures/">WLFI Loses Half Its Value as Binance Reviews Futures Closures</a></li>    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s31dc7db">
+  <div class="sde009c0">
+    <p class="sf90387e">Finality</p>
+    <nav class="sf679732" aria-label="Site">
+      <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">Masthead</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s854312d">Reporting and analysis — not a recommendation to buy or sell.</p>
+    <p class="s4bd746c">© 2026 Finality</p>
+  </div>
+</footer>
+</body>
+</html>
