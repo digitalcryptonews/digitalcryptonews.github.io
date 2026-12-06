@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do automated market makers work? Pricing explained</title>
+<meta name="description" content="An automated market maker (AMM) prices a swap from the pool&#39;s current reserves; here is how the curve, fees, and arbitrage set the price.">
+<link rel="canonical" href="https://digitalcryptonews.github.io/how-do-automated-market-makers-work/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#0a0b13">
+<meta name="author" content="The Finality Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Finality">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How do automated market makers work?">
+<meta property="og:description" content="An automated market maker (AMM) prices a swap from the pool&#39;s current reserves; here is how the curve, fees, and arbitrage set the price.">
+<meta property="og:url" content="https://digitalcryptonews.github.io/how-do-automated-market-makers-work/">
+<meta property="og:image" content="https://digitalcryptonews.github.io/assets/covers/how-do-automated-market-makers-work-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How do automated market makers work?"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How do automated market makers work?">
+<meta name="twitter:description" content="An automated market maker (AMM) prices a swap from the pool&#39;s current reserves; here is how the curve, fees, and arbitrage set the price.">
+<meta property="article:published_time" content="2026-12-06T08:20:45+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/assets/sf0c4226ca7.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Finality" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://digitalcryptonews.github.io/#website",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Finality reports crypto news: protocol upgrades, network incidents, exchange and stablecoin developments, regulation and the projects shaping blockchain."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://digitalcryptonews.github.io/how-do-automated-market-makers-work/#webpage",
+      "url": "https://digitalcryptonews.github.io/how-do-automated-market-makers-work/",
+      "name": "How do automated market makers work? Pricing explained",
+      "isPartOf": {
+        "@id": "https://digitalcryptonews.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://digitalcryptonews.github.io/how-do-automated-market-makers-work/#article",
+      "headline": "How do automated market makers work?",
+      "isAccessibleForFree": true,
+      "description": "An automated market maker (AMM) prices a swap from the pool's current reserves; here is how the curve, fees, and arbitrage set the price.",
+      "datePublished": "2026-12-06T08:20:45+00:00",
+      "dateModified": "2026-12-06T08:20:45+00:00",
+      "url": "https://digitalcryptonews.github.io/how-do-automated-market-makers-work/",
+      "mainEntityOfPage": {
+        "@id": "https://digitalcryptonews.github.io/how-do-automated-market-makers-work/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "wordCount": 828,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-do-automated-market-makers-work-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-do-automated-market-makers-work-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-do-automated-market-makers-work-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digitalcryptonews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How do automated market makers work?",
+          "item": "https://digitalcryptonews.github.io/how-do-automated-market-makers-work/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://digitalcryptonews.github.io/#org",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://digitalcryptonews.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5310415" href="#main">Skip to content</a>
+<header class="s33420e7">
+  <div class="s6a0e32e">
+    <a class="s888ca35" href="/">Finality</a>
+    <p class="s9c11555">Crypto protocol and market news</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s2df380e s80bd518">
+  <header class="s9285f16">
+    <h1 class="s8fadb46">How do automated market makers work?</h1>
+<p class="s8b5835b">An automated market maker (AMM) prices a swap from the pool&#39;s current reserves; here is how the curve, fees, and arbitrage set the price.</p>    <p class="s20d0529 s6761fa5"><span>The Finality Desk</span><time datetime="2026-12-06T08:20:45+00:00">Dec 6, 2026 · 08:20 UTC</time><span>5 min read</span><span>#550c20</span></p>
+  </header>
+<figure class="sf48ee97"><img width="1200" height="630" fetchpriority="high" class="se782955" src="/assets/covers/how-do-automated-market-makers-work.jpg" alt="How do automated market makers work?"></figure>  <div class="s6dbe647"><p>An automated market maker (AMM) prices a swap by applying a fixed pricing rule to the current reserves of a liquidity pool. As a trade fills, it changes those reserves, so later units of the same swap usually execute at progressively different prices; the swap moves the pool along its pricing curve.</p>
+<ul>
+<li>Read a pool's quoted output and know that it is an average over the trade, not the marginal price.</li>
+<li>Separate the average execution price from the pool's final marginal price.</li>
+<li>See why arbitrage trades keep pool pricing connected to outside markets.</li>
+</ul>
+<p>It takes one pricing rule, one worked swap, and one distinction.</p>
+<h2>A swap moves the pool along its pricing curve</h2>
+<p>A swap moves the pool along its pricing curve because the constant-product rule keeps x × y = k before fees. Here x and y are the reserves of the two tokens in the pool, and k is a constant that stays the same for every trade that does not add or remove liquidity. The invariant is not a price; it is the product of the two reserves.</p>
+<p>Take a pool with 1000 A and 1000 B, so k = 1,000,000. You swap 100 A. The contract adds your 100 A to x, so x = 1100 A. It then solves x × y = k for y: y = 1,000,000 / 1100 = 909.0909 B. The pool sends you the difference between the old y and the new y: 1000 − 909.0909 = 90.9091 B. That is the quoted output for a 100 A input before fees.</p>
+<p>Your average execution price is 90.9091 / 100 = 0.9091 B per A. The pool's final marginal price is y / x = 909.0909 / 1100 = 0.8264 B per A. These are two different numbers. The price shown in an interface is the marginal price at current reserves; it cannot price an entire pool-moving trade. The output of a swap is an integral over the curve, not the marginal price times the input.</p>
+<p>Calculate the average execution price separately from the pool's final marginal price. The first tells you what you actually got for your tokens; the second tells you what the next tiny swap will pay. Both are visible from the same reserves when you know the invariant.</p>
+<h2>Fees and arbitrage connect the curve to the market</h2>
+<p>Fees reduce the effective input before the curve calculation. The contract takes the fee out of the input, so a 100 A input contributes less than 100 A to the pricing rule. The fee tokens stay in the pool, so k drifts upward over time; that is how liquidity providers earn from trading activity.</p>
+<p>The mechanism runs through five steps:</p>
+<ol>
+<li>Input tokens arrive in the pool contract.</li>
+<li>The contract takes the fee out of the input.</li>
+<li>The curve calculation uses the post-fee input and current reserves to compute output.</li>
+<li>The contract transfers output tokens to the trader.</li>
+<li>The pool's reserves update for the next swap.</li>
+</ol>
+<p>Arbitrage trades connect this self-contained pricing to outside markets. If the pool's marginal price is below the price on a centralized exchange, arbitrageurs buy the cheap token from the pool until the curve reaches the external price. If the pool's price is above, they sell into the pool. The AMM does not need an oracle for this basic model; the arbitrage trade is the mechanism that moves reserves back into line.</p>
+<h2>Concentrated ranges and other curves change the distribution</h2>
+<p>Other pricing curves change the distribution of liquidity instead of using a single constant product across all prices. Stable-swap curves flatten the middle of the price range for pairs of similar assets, so large trades move price less near the peg. Concentrated liquidity AMMs (CLMMs) let liquidity providers allocate capital inside a custom price band instead of across zero to infinity. Blackhole swap, an Avalanche decentralized exchange, offers CLMM ranges.</p>
+<p>A narrower range concentrates capital, which means more liquidity depth inside that range and larger returns per unit of capital when the price stays there. It also requires closer management. If price moves out of the band, the position stops earning fees until price returns, and the liquidity becomes entirely one token. A liquidity provider checks the audits and incident record on the page that answers the question <a href="https://blackholeswap.app" rel="noopener">is blackhole swap safe</a> before depositing into a concentrated range.</p>
+<h2>What else matters when you trade against a pool</h2>
+<p>Two other questions matter when you trade against a pool: what happens to the liquidity provider, and where the price comes from.</p>
+<h3>what is impermanent loss</h3>
+<p>Impermanent loss is the change in a liquidity provider's inventory value compared with simply holding the deposited assets. LP inventory changes can underperform holding the deposited assets, and the gap is realized only if the provider withdraws at that price.</p>
+<h3>do AMMs use price oracles</h3>
+<p>Basic constant-product pricing uses reserves; other designs incorporate oracles. A standard constant-product AMM does not need an oracle because arbitrageurs perform the price update by trading.</p></div>
+  <aside class="sf6772fe">
+    <h2 class="s1fbb41f">Related</h2>
+    <ul class="sdb65053">
+<li><a href="/why-polygon-bridge-withdrawal-fees-are-high-the-ethereum-claim/">Why Polygon bridge withdrawal fees are high: the Ethereum claim</a></li><li><a href="/which-chains-does-acrossbridge-support-decide-your-route/">Which chains does Acrossbridge support? Decide your route</a></li><li><a href="/how-to-set-up-recurring-token-swaps-on-sushiswap-for-supported-pairs/">How to set up recurring token swaps on SushiSwap for supported pairs</a></li><li><a href="/should-i-bridge-eth-or-weth-to-mantle-contract-choice/">Should I bridge ETH or WETH to Mantle? Contract choice</a></li>    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s31dc7db">
+  <div class="sde009c0">
+    <p class="sf90387e">Finality</p>
+    <nav class="sf679732" aria-label="Site">
+      <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">Masthead</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s854312d">Reporting and analysis — not a recommendation to buy or sell.</p>
+    <p class="s4bd746c">© 2026 Finality</p>
+  </div>
+</footer>
+</body>
+</html>
