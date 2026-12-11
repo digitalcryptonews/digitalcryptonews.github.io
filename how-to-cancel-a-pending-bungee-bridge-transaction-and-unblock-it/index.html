@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Cancel a Pending Bungee Bridge Transaction | Finality</title>
+<meta name="description" content="Learn how to cancel a pending Bungee Bridge transaction by replacing it at the same nonce, clearing earlier blockers, and checking its source-chain status.">
+<link rel="canonical" href="https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#0a0b13">
+<meta name="author" content="The Finality Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Finality">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to Cancel a Pending Bungee Bridge Transaction and Unblock It">
+<meta property="og:description" content="Learn how to cancel a pending Bungee Bridge transaction by replacing it at the same nonce, clearing earlier blockers, and checking its source-chain status.">
+<meta property="og:url" content="https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/">
+<meta property="og:image" content="https://digitalcryptonews.github.io/assets/covers/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to Cancel a Pending Bungee Bridge Transaction and Unblock It"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Cancel a Pending Bungee Bridge Transaction and Unblock It">
+<meta name="twitter:description" content="Learn how to cancel a pending Bungee Bridge transaction by replacing it at the same nonce, clearing earlier blockers, and checking its source-chain status.">
+<meta property="article:published_time" content="2026-12-11T17:36:02+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/assets/sf0c4226ca7.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Finality" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://digitalcryptonews.github.io/#website",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Finality reports crypto news: protocol upgrades, network incidents, exchange and stablecoin developments, regulation and the projects shaping blockchain."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/#webpage",
+      "url": "https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/",
+      "name": "How to Cancel a Pending Bungee Bridge Transaction | Finality",
+      "isPartOf": {
+        "@id": "https://digitalcryptonews.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/#article",
+      "headline": "How to Cancel a Pending Bungee Bridge Transaction and Unblock It",
+      "isAccessibleForFree": true,
+      "description": "Learn how to cancel a pending Bungee Bridge transaction by replacing it at the same nonce, clearing earlier blockers, and checking its source-chain status.",
+      "datePublished": "2026-12-11T17:36:02+00:00",
+      "dateModified": "2026-12-11T17:36:02+00:00",
+      "url": "https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/",
+      "mainEntityOfPage": {
+        "@id": "https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "wordCount": 787,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digitalcryptonews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to Cancel a Pending Bungee Bridge Transaction and Unblock It",
+          "item": "https://digitalcryptonews.github.io/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://digitalcryptonews.github.io/#org",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://digitalcryptonews.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5310415" href="#main">Skip to content</a>
+<header class="s33420e7">
+  <div class="s6a0e32e">
+    <a class="s888ca35" href="/">Finality</a>
+    <p class="s9c11555">Crypto protocol and market news</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s2df380e s80bd518">
+  <header class="s9285f16">
+    <h1 class="s8fadb46">How to Cancel a Pending Bungee Bridge Transaction and Unblock It</h1>
+<p class="s8b5835b">Learn how to cancel a pending Bungee Bridge transaction by replacing it at the same nonce, clearing earlier blockers, and checking its source-chain status.</p>    <p class="s20d0529 s6761fa5"><span>The Finality Desk</span><time datetime="2026-12-11T17:36:02+00:00">Dec 11, 2026 · 17:36 UTC</time><span>4 min read</span><span>#91ae80</span></p>
+  </header>
+<figure class="sf48ee97"><img width="1200" height="630" fetchpriority="high" class="se782955" src="/assets/covers/how-to-cancel-a-pending-bungee-bridge-transaction-and-unblock-it.jpg" alt="How to Cancel a Pending Bungee Bridge Transaction and Unblock It"></figure>  <div class="s6dbe647"><p>To cancel a pending Bungee Bridge transaction, use the sending wallet’s cancel or speed-up action to submit a replacement at the same nonce with a higher gas fee. This works only before the source-chain transaction confirms; EVM accounts process nonces in order, so an earlier pending transaction from the same account may need attention first.</p>
+<h2>A replacement competes for the same nonce</h2>
+<p>A wallet does not erase a transaction already broadcast to the network. Instead, its cancel action submits a competing transaction with the original transaction’s nonce and a higher gas fee. If the replacement confirms first, the original action at that nonce cannot execute.</p>
+<p>The nonce is the account’s transaction sequence number on that network. Only one transaction can be confirmed for a given nonce, so the original and replacement compete for the same place in the sequence. The replacement consumes that nonce if it confirms; it does not undo a transaction that has already confirmed.</p>
+<p>One common slip is treating the Bungee Bridge transfer as the only pending item. The account may have an older transaction queued ahead of it. <a href="https://digitalcryptonews.github.io/canceling-a-stuck-ethereum-transaction/">Bungee Bridge transaction cancellation</a> depends on resolving that earlier nonce first when it blocks the transfer, because a later replacement cannot make the network skip the sequence.</p>
+<h2>Find and clear the earliest blocker</h2>
+<p>Open the wallet used to submit the transfer, select the source network, and locate the pending transaction. Confirm the account, nonce, and status before choosing an action. A transaction shown as pending on the source network has not yet completed the first step of the cross-chain transfer.</p>
+<p>Look for any earlier pending transaction from that same account on the same network. EVM transactions are processed in nonce order. If nonce 12 is pending and the Bungee transaction uses nonce 13, replacing nonce 13 alone leaves nonce 12 blocking both transactions. Resolve the earliest pending nonce first, then revisit nonce 13.</p>
+<p>In MetaMask, open the pending transaction and choose <strong>Speed up</strong> or <strong>Cancel</strong>, if the option is available. MetaMask resubmits with the same nonce and a higher gas fee. Review the replacement details and approve them in the wallet. You need some of the source network’s native asset to pay the replacement gas fee.</p>
+<p>“Cancel” is still a replacement transaction. It commonly uses the same nonce with a no-op action, so if it confirms, the original action at that nonce is displaced. A speed-up replacement instead resubmits the intended action with a higher fee. In either case, the result depends on the replacement being accepted and confirmed before the original.</p>
+<h2>Follow the replacement on the source chain</h2>
+<p>Consider an account with nonce 12 pending and a Bungee Bridge source transaction at nonce 13. The wallet shows the bridge transaction as pending. The user first replaces nonce 12 with a higher-fee transaction and waits for it to confirm. The account can then progress to nonce 13; the user opens that transaction and chooses cancel or speed up. Once the replacement confirms, the source-chain status shows whether the bridge action was displaced or submitted successfully.</p>
+<p>After approving a replacement, keep the wallet on the source network and watch its status. If the replacement remains pending, the same nonce is still unresolved. A higher fee may help it compete, but the wallet displays the fee it proposes; review that amount before approval. EIP-155 ties a legacy transaction signature to a chain ID for replay protection, so make sure the wallet is on the intended source network when reviewing the transaction.</p>
+<p>Once the source transaction confirms, a wallet cancellation cannot reverse it. Follow the transfer’s destination status instead. If the source action succeeded but the destination leg did not complete, use the relevant recovery path for that transfer rather than trying to replace a nonce that has already been consumed.</p>
+<h2>How to speed up a pending Bungee transaction</h2>
+<h3>When should I use speed up?</h3>
+<p>Use speed up when the pending source transaction is the earliest unresolved nonce and you want that same action to compete for confirmation with a higher gas fee. Confirm the account and network, approve the replacement, then track the replacement transaction’s status on the source chain.</p>
+<h3>Why is my Bungee Bridge transaction still pending?</h3>
+<p>An earlier pending transaction from the same account may be holding up its nonce sequence. Find the lowest pending nonce first. If the source transaction has already confirmed, the remaining wait concerns the transfer’s destination stage, not a cancellation that the sending wallet can perform.</p>
+<p>The result is clear when the source-chain record shows the nonce consumed by the replacement: the original action at that nonce did not execute. If the original appears as confirmed instead, the transfer has passed the point where wallet cancellation can stop it.</p></div>
+  <aside class="sf6772fe">
+    <h2 class="s1fbb41f">Related</h2>
+    <ul class="sdb65053">
+<li><a href="/how-evm-caching-speeds-up-ethereum-block-building/">How EVM Caching Speeds Up Ethereum Block Building</a></li><li><a href="/debridge-alternatives-for-bnb-chain-to-solana-including-portal-bridge/">deBridge Alternatives for BNB Chain to Solana, Including Portal Bridge</a></li><li><a href="/cashing-out-avalanche-tokens-to-a-bank-account/">Cashing out Avalanche tokens to a bank account</a></li><li><a href="/how-to-respond-after-connecting-to-a-fake-revokecash-website/">How to respond after connecting to a fake revokecash website</a></li>    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s31dc7db">
+  <div class="sde009c0">
+    <p class="sf90387e">Finality</p>
+    <nav class="sf679732" aria-label="Site">
+      <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">Masthead</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s854312d">Reporting and analysis — not a recommendation to buy or sell.</p>
+    <p class="s4bd746c">© 2026 Finality</p>
+  </div>
+</footer>
+</body>
+</html>
