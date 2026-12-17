@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to submit a Flashbots bundle from multiple wallets</title>
+<meta name="description" content="Learn how to submit a Flashbots bundle from multiple wallets: sign each transaction locally, simulate them in order, then submit them together.">
+<link rel="canonical" href="https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#0a0b13">
+<meta name="author" content="The Finality Desk"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Finality">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to submit a Flashbots bundle from multiple wallets">
+<meta property="og:description" content="Learn how to submit a Flashbots bundle from multiple wallets: sign each transaction locally, simulate them in order, then submit them together.">
+<meta property="og:url" content="https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/">
+<meta property="og:image" content="https://digitalcryptonews.github.io/assets/covers/how-to-submit-a-flashbots-bundle-from-multiple-wallets-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to submit a Flashbots bundle from multiple wallets"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to submit a Flashbots bundle from multiple wallets">
+<meta name="twitter:description" content="Learn how to submit a Flashbots bundle from multiple wallets: sign each transaction locally, simulate them in order, then submit them together.">
+<meta property="article:published_time" content="2026-12-17T18:59:53+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/assets/sf0c4226ca7.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Finality" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://digitalcryptonews.github.io/#website",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Finality reports crypto news: protocol upgrades, network incidents, exchange and stablecoin developments, regulation and the projects shaping blockchain."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/#webpage",
+      "url": "https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/",
+      "name": "How to submit a Flashbots bundle from multiple wallets",
+      "isPartOf": {
+        "@id": "https://digitalcryptonews.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/#article",
+      "headline": "How to submit a Flashbots bundle from multiple wallets",
+      "isAccessibleForFree": true,
+      "description": "Learn how to submit a Flashbots bundle from multiple wallets: sign each transaction locally, simulate them in order, then submit them together.",
+      "datePublished": "2026-12-17T18:59:53+00:00",
+      "dateModified": "2026-12-17T18:59:53+00:00",
+      "url": "https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/",
+      "mainEntityOfPage": {
+        "@id": "https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://digitalcryptonews.github.io/#org"
+      },
+      "wordCount": 930,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-to-submit-a-flashbots-bundle-from-multiple-wallets-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-to-submit-a-flashbots-bundle-from-multiple-wallets-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://digitalcryptonews.github.io/assets/covers/how-to-submit-a-flashbots-bundle-from-multiple-wallets-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digitalcryptonews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How to submit a Flashbots bundle from multiple wallets",
+          "item": "https://digitalcryptonews.github.io/how-to-submit-a-flashbots-bundle-from-multiple-wallets/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://digitalcryptonews.github.io/#org",
+      "name": "Finality",
+      "url": "https://digitalcryptonews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://digitalcryptonews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://digitalcryptonews.github.io/editorial-policy/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s5310415" href="#main">Skip to content</a>
+<header class="s33420e7">
+  <div class="s6a0e32e">
+    <a class="s888ca35" href="/">Finality</a>
+    <p class="s9c11555">Crypto protocol and market news</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s2df380e s80bd518">
+  <header class="s9285f16">
+    <h1 class="s8fadb46">How to submit a Flashbots bundle from multiple wallets</h1>
+<p class="s8b5835b">Learn how to submit a Flashbots bundle from multiple wallets: sign each transaction locally, simulate them in order, then submit them together.</p>    <p class="s20d0529 s6761fa5"><span>The Finality Desk</span><time datetime="2026-12-17T18:59:53+00:00">Dec 17, 2026 · 18:59 UTC</time><span>5 min read</span><span>#2ec646</span></p>
+  </header>
+<figure class="sf48ee97"><img width="1200" height="630" fetchpriority="high" class="se782955" src="/assets/covers/how-to-submit-a-flashbots-bundle-from-multiple-wallets.jpg" alt="How to submit a Flashbots bundle from multiple wallets"></figure>  <div class="s6dbe647"><p>Two cooperating wallets can submit dependent transactions together in one Flashbots bundle: sign each transaction with its own wallet, simulate the ordered transactions, then send one <em>eth_sendBundle</em> request. This works when both transactions can be included in the same target block; separate private submissions do not make them atomic.</p>
+<p>For this Ethereum task, <a href="https://flashbots.app/" rel="noopener">Flashbots</a> lets you coordinate the funding transfer and the token transfer in an explicit bundle, so both transactions can be submitted as one ordered unit. Flashbots’ <em>eth_sendBundle</em> request carries the signed transactions together, while <em>authSigner</em> authenticates the request separately from the wallets that sign them.</p>
+<h2>How should you prepare transactions from two wallets?</h2>
+<p>A multiwallet bundle is an ordered list of signed transactions from different senders that a builder can attempt to include in one block. It is not a contract call: the transactions keep their own senders, nonces and signatures.</p>
+<p>Suppose Wallet A has ETH and Wallet B owns tokens but lacks enough ETH for gas. Put A’s ETH transfer first and B’s token transfer second. If the first transaction executes before the second, the ETH can fund B’s gas. The bundle’s order matters because B’s starting balance alone would not cover the later transaction’s gas.</p>
+<p>Allocate nonces separately for each wallet. Wallet A’s funding transaction uses A’s next nonce; Wallet B’s token transaction uses B’s next nonce. Set the fee fields on each transaction for its own sender and target block. A valid nonce for one wallet says nothing about the other wallet’s nonce.</p>
+<p>Use local signers for both wallets, a read RPC endpoint for simulation, and a separate <em>authSigner</em> for the relay request. Keep both required transactions out of any permitted-revert list. If either transaction may be skipped, the bundle can execute without the funding or token transfer that makes the plan work.</p>
+<h2>How do you simulate and submit the bundle?</h2>
+<p>Use the documented <a href="https://github.com/flashbots/ethers-provider-flashbots-bundle" rel="nofollow noopener">ethers-provider-flashbots-bundle example</a> as the implementation pattern. It creates a Flashbots provider from an Ethereum provider and an authentication signer, signs transactions locally, and submits the signed list with <em>eth_sendBundle</em>.</p>
+<ol>
+<li><p>Create the Ethereum provider and Flashbots provider, then populate one transaction for each wallet. Read each sender’s pending nonce and set the transaction’s destination, value or data, and fee fields. Keep the funding transaction first.</p></li>
+<li><p>Sign each populated transaction with its own local wallet. Add the signed transactions to the bundle in execution order: Wallet A’s ETH transfer, then Wallet B’s token transfer.</p><p>Do not sign both transactions with one wallet. The sender recovered from each signature must match the wallet whose nonce and balance the transaction uses.</p></li>
+<li><p>Simulate the signed bundle for the target block with <em>eth_callBundle</em>. Check the execution results and balances in order. The simulated funding transaction must leave Wallet B with enough ETH to pay the gas for its token transfer.</p><p>Resolve nonce, balance, fee or revert errors before submission. A simulation that places B’s transaction before A’s funding transaction tests the wrong balance state.</p></li>
+<li><p>Submit the same signed, ordered transaction list for the target block with <em>eth_sendBundle</em>. If the target block passes without inclusion, refresh the relevant state, re-sign if transaction fields or nonces changed, simulate again, and retarget the bundle.</p></li>
+<li><p>Check the chain after the target block. Both transactions should have successful receipts in the same block. Confirm that A’s transaction appears before B’s, and that B’s receipt contains the expected token transfer.</p></li>
+</ol>
+<p>That final check distinguishes a completed dependency from two transactions that happened to succeed at different times. If B’s transfer lands in a later block, it did not execute as part of the same bundle outcome.</p>
+<p>For the decision, compare cases that differ only in dependency. When B needs A’s transfer to afford gas, choose the explicit bundle workflow: ordering and shared inclusion matter. When both wallets can transact independently and neither transaction relies on the other, individual Protect submissions are separate transactions; they do not establish bundle atomicity. If execution is dependent, use the linked Ethereum resource’s explicit-bundle workflow because it matches the dependency.</p>
+<p>For a token transfer whose sender still holds funds on an exchange, the starting point is different: the funds must first reach a wallet before that wallet can sign an on-chain transaction. Once both transactions are wallet-signed and one depends on the other, ordering them together lets you reason about the funding balance at execution time.</p>
+<h2>Flashbots bundle contract and timestamp questions</h2>
+<h3>Do Flashbots bundles require a contract?</h3>
+<p>No. The submission itself is an off-chain transaction list. Each transaction can call a contract, such as a token transfer, but the bundle does not require a contract to coordinate its transactions.</p>
+<h3>What is the Flashbots bundle timestamp window?</h3>
+<p>Timestamp bounds are optional eligibility constraints. Add them when the transactions should only be considered within a chosen time window; otherwise, the target block determines when the bundle is submitted for inclusion.</p>
+<h3>How do I replace a bundle?</h3>
+<p>Build and sign the revised transaction list, then submit it for the intended target block. If a transaction’s nonce or fee fields changed, sign it again and simulate the new list before submission.</p>
+<h3>Why can a successful simulation miss inclusion?</h3>
+<p>Simulation checks execution against the state and target block assumptions available at that time. Inclusion can still fail if the block passes without the bundle, or if relevant state changes before execution. Retarget the bundle and simulate against the updated state.</p>
+<h3>How are builder payments calculated?</h3>
+<p>They depend on the transactions and payment mechanism used in the bundle. Inspect the signed transactions and the simulation results to see the gas costs and any explicit payment included in the execution.</p></div>
+  <aside class="sf6772fe">
+    <h2 class="s1fbb41f">Related</h2>
+    <ul class="sdb65053">
+<li><a href="/revolut-launches-leveraged-crypto-futures-on-revolut-x/">Revolut launches leveraged crypto futures on Revolut X</a></li><li><a href="/nasdaqs-latitude-ats-targets-q2-2027-launch-for-issuer-backed-equity-t/">Nasdaq’s Latitude ATS targets Q2 2027 launch for issuer-backed equity tokens</a></li><li><a href="/op-labs-cuts-about-half-its-team-as-zk-dispute-proofs-are-postponed/">OP Labs cuts about half its team as ZK dispute proofs are postponed</a></li><li><a href="/how-to-add-mnt-to-mantle-after-bridging-eth/">How to add MNT to Mantle after bridging ETH</a></li>    </ul>
+  </aside>
+</article>
+</main>
+
+<footer class="s31dc7db">
+  <div class="sde009c0">
+    <p class="sf90387e">Finality</p>
+    <nav class="sf679732" aria-label="Site">
+      <ul>
+<li><a href="/">Home</a></li><li><a href="/archive/">All articles</a></li><li><a href="/about/">Masthead</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>      </ul>
+    </nav>
+    <p class="s854312d">Reporting and analysis — not a recommendation to buy or sell.</p>
+    <p class="s4bd746c">© 2026 Finality</p>
+  </div>
+</footer>
+</body>
+</html>
